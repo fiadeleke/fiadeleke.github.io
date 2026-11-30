@@ -2,12 +2,12 @@
 
 > Legal and Regulatory Leadership | Technology, Digital Regulation and Governance
 
-Fiyinfoluwa Adeleke is a senior legal and regulatory executive working across technology, digital regulation and governance. His experience spans contested regulatory proceedings, regulatory policy, governance design, technology implementation and incident response across international businesses in EMEA, APAC and Latin America.
+Fiyinfoluwa Adeleke is a senior legal and regulatory executive, and Regulatory Intelligence & AI Governance Architect at RisqBase, working across technology, digital regulation and governance. His experience spans contested regulatory proceedings, regulatory policy, governance design, technology implementation and incident response across international businesses in EMEA, APAC and Latin America.
 
 ## Current roles
 
 - Ambar - Eminent Practitioner (October 2026 to present). Invitation-only recognition granted to a select group of lawyers demonstrating outstanding leadership, expertise and impact within Ambar's global legal community.
-- KEATTEL Limited - Managing Director | Principal, Regulatory Advisory (October 2026 to present). Lead regulatory advisory at a specialist regulatory and compliance advisory firm focused on privacy, AI, cybersecurity and digital resilience.
+- KEATTEL Limited - Managing Director | Principal, Regulatory Advisory (October 2026 to present). Lead regulatory advisory at a specialist regulatory and compliance advisory firm focused on privacy, AI, cybersecurity and digital resilience. https://keattel.com
 - RisqBase (Zagreb) - Regulatory Intelligence & AI Governance Architect (October 2026 to present). Leads product design for RALIA, an integrated compliance intelligence platform for EU digital regulation. https://ralia.io
 
 ## Previous roles
@@ -33,6 +33,10 @@ Fiyinfoluwa Adeleke is a senior legal and regulatory executive working across te
 
 - Trust, safety and law enforcement
 - Information security, incident and breach response
+
+### Regulatory Technology and Product
+
+- Regulatory intelligence and compliance product (RALIA at RisqBase)
 
 ### Cross-cutting
 
@@ -63,6 +67,7 @@ Fiyinfoluwa Adeleke is a senior legal and regulatory executive working across te
 
 ## Contact
 
-- Email: fiyinfoluwa.adeleke@gmail.com
+- RisqBase email: fiyin@risqbase.com
+- Personal email: fiyinfoluwa.adeleke@gmail.com
 - LinkedIn: https://www.linkedin.com/in/fiyinfoluwaadeleke
 - Location: Dublin, Ireland
