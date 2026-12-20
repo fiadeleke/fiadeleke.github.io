@@ -2,13 +2,13 @@
 
 > Legal and Regulatory Leadership | Technology, Digital Regulation and Governance
 
-Fiyinfoluwa Adeleke is a senior legal and regulatory executive, and Regulatory Intelligence & AI Governance Architect at RisqBase, working across technology, digital regulation and governance. His experience spans contested regulatory proceedings, regulatory policy, governance design, technology implementation and incident response across international businesses in EMEA, APAC and Latin America.
+Fiyinfoluwa Adeleke is a senior legal and regulatory executive, and Privacy, Regulatory Intelligence & AI Governance Architect at RisqBase, working across technology, digital regulation and governance. His experience spans contested regulatory proceedings, regulatory policy, governance design, technology implementation and incident response across international businesses in EMEA, APAC and Latin America.
 
 ## Current roles
 
 - Ambar - Eminent Practitioner (October 2026 to present). Invitation-only recognition granted to a select group of lawyers demonstrating outstanding leadership, expertise and impact within Ambar's global legal community. Ambar membership has three tiers (Member, Partner, Eminent); Eminent is by invitation only. https://www.ambarpartners.com/membership-plans.html
 - KEATTEL Limited - Managing Director | Principal, Regulatory Advisory (October 2026 to present). Lead regulatory advisory at a specialist regulatory and compliance advisory firm focused on privacy, AI, cybersecurity and digital resilience. https://keattel.com
-- RisqBase (Zagreb) - Regulatory Intelligence & AI Governance Architect (October 2026 to present). Leads product design for RALIA, an integrated compliance intelligence platform for EU digital regulation. https://ralia.io
+- RisqBase (Zagreb) - Privacy, Regulatory Intelligence & AI Governance Architect (October 2026 to present). RisqBase builds SoftTally, AI-powered financial records and compliance software for sole traders and small service businesses. Leads product design and privacy by design, turning EU regulation into how the product is built. https://softtally.com
 
 ## Previous roles
 
@@ -36,7 +36,7 @@ Fiyinfoluwa Adeleke is a senior legal and regulatory executive, and Regulatory I
 
 ### Regulatory Technology and Product
 
-- Regulatory intelligence and compliance product (RALIA at RisqBase)
+- Financial records and compliance product (SoftTally at RisqBase)
 
 ### Cross-cutting
 
